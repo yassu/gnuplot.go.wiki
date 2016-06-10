@@ -3,7 +3,7 @@
 At first, make `/tmp/gnuplot.go` directory:
 
 ``` bash
-mkdir /tmp/gnuplot.go/
+% mkdir /tmp/gnuplot.go/
 ```
 
 First, write golang code by this library.
