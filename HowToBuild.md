@@ -1,5 +1,11 @@
 # How to build
 
+At first, make `/tmp/gnuplot.go` directory:
+
+``` bash
+mkdir /tmp/gnuplot.go/
+```
+
 First, write golang code by this library.
 
 One of most simple list is following (let filename is `sample1.go`):
